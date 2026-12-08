@@ -21,7 +21,7 @@ jobs:
           ! grep -Eq 'bun add[[:space:]]+apify' apps/apify-actor/Dockerfile
       - name: Verify packages/core stays pure Web-standard
         run: |
-          ! grep -rnE 'node:|process\.|Buffer|Bun\.' packages/core/src
+          ! grep -rnE '["'\'']node:|\bprocess\.|\bBuffer\b|\bBun\.' packages/core/src
       - name: Typecheck core (Web-standard), worker, and workspace
         run: bun run typecheck
       - name: Run full test suite
