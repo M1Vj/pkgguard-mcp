@@ -1,0 +1,28 @@
+{
+  "title": "PkgGuard MCP Input",
+  "description": "Run a single deterministic PkgGuard supply-chain audit (or connect via Apify Standby Mode to POST /mcp, POST /v1/:tool, or GET /openapi.json).",
+  "type": "object",
+  "schemaVersion": 1,
+  "properties": {
+    "tool": {
+      "title": "Audit Tool",
+      "type": "string",
+      "description": "Which PkgGuard deterministic supply-chain audit tool to execute in single-run mode.",
+      "enum": [
+        "audit_package",
+        "audit_manifest_sbom",
+        "check_osv_vulnerabilities",
+        "compare_package_health"
+      ],
+      "default": "audit_package"
+    },
+    "arguments": {
+      "title": "Tool Arguments",
+      "type": "object",
+      "description": "JSON argument payload matching the selected tool's schema.",
+      "editor": "json",
+      "default": {}
+    }
+  },
+  "required": ["tool", "arguments"]
+}

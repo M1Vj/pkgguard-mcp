@@ -1,0 +1,9 @@
+{
+  "name": "@pkgguard/cli",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "bin": {
+    "pkgguard": "./src/cli.ts"
+  }
+}

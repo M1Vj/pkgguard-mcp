@@ -1,0 +1,14 @@
+{
+  "actorOutputSchemaVersion": 1,
+  "title": "PkgGuard MCP Audit Receipts",
+  "description": "Deterministic SHA-256 pkgguard_receipt_v1 JSON supply-chain security receipts emitted to the default dataset.",
+  "type": "object",
+  "properties": {
+    "receipts": {
+      "type": "string",
+      "title": "Audit Receipts",
+      "description": "SHA-256 hashed pkgguard_receipt_v1 JSON items emitted by single-run audits.",
+      "template": "{{links.apiDefaultDatasetUrl}}/items"
+    }
+  }
+}

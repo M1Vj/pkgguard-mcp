@@ -1,0 +1,13 @@
+name = "pkgguard-mcp"
+main = "src/index.ts"
+compatibility_date = "2026-04-01"
+
+[vars]
+PKGGUARD_PAYMENT_MODE = "hybrid"
+PKGGUARD_X402_NETWORK = "eip155:8453"
+PKGGUARD_X402_ASSET = "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913"
+
+# Configure secrets via `wrangler secret put`:
+# - PKGGUARD_X402_PAY_TO
+# - PKGGUARD_X402_FACILITATOR_URL
+# - PKGGUARD_API_KEYS_SHA256

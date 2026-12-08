@@ -1,0 +1,22 @@
+{
+  "package-audit": {
+    "eventTitle": "Single Package Security & License Audit",
+    "eventDescription": "Audit an npm, PyPI, or Cargo package for OSV CVEs/GHSAs, SPDX license & copyleft flags, deprecation/yanked status, release age, and typosquatting similarity.",
+    "eventPriceUsd": 0.005
+  },
+  "sbom-audit": {
+    "eventTitle": "Manifest SBOM Vulnerability & License Policy Audit",
+    "eventDescription": "Parse package.json, requirements.txt, or Cargo.toml (up to 100 dependencies), run batched OSV and license policy checks, and emit a baseline-diffable pkgguard_receipt_v1.",
+    "eventPriceUsd": 0.015
+  },
+  "osv-batch-check": {
+    "eventTitle": "OSV Batch Vulnerability Lookup",
+    "eventDescription": "Run a deterministic batch vulnerability check against api.osv.dev/v1/querybatch for up to 100 ecosystem/name/version tuples with severity counts and upgrade targets.",
+    "eventPriceUsd": 0.005
+  },
+  "package-compare": {
+    "eventTitle": "Side-by-Side Package Health Comparison",
+    "eventDescription": "Compare 2 to 5 candidate npm, PyPI, or Cargo packages on vulnerabilities, license compatibility, release recency, deprecation status, and OpenSSF Scorecard.",
+    "eventPriceUsd": 0.01
+  }
+}
