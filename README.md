@@ -1,5 +1,7 @@
 # PkgGuard MCP
 
+**[Prepare a request to check a package’s declared license](https://m1vj.github.io/agentic-proof-web/tools/#pkgguard)** in the free input builder. Copy the JSON into [PkgGuard on Apify](https://apify.com/m1vj/pkgguard-mcp) to run it for $0.005 per package audit. Confirm current pricing before starting.
+
 Deterministic supply-chain security, OSV vulnerability, SPDX license policy, and typosquatting audit server for npm, PyPI, and Cargo. Runs as an MCP `2025-03-26` server (Streamable HTTP and stdio), OpenAPI `3.0.2` REST API (RapidAPI-ready), Cloudflare Worker, Apify Standby Pay-Per-Event Actor, and standalone CLI.
 
 Every audit emits a canonical SHA-256 hashed `pkgguard_receipt_v1` JSON receipt with explicit `not_tested[]` boundaries and baseline diffing (`new`, `open`, `resolved`).
