@@ -5,6 +5,7 @@
   "description": "Deterministic npm, PyPI, and Cargo supply-chain security MCP server querying official OSV, deps.dev, and registry APIs to emit SHA-256 hashed pkgguard_receipt_v1 audit receipts.",
   "version": "1.0",
   "usesStandbyMode": true,
+  "readme": "./README.md",
   "webServerMcpPath": "/mcp",
   "input": "./input_schema.json",
   "output": "./output_schema.json",
